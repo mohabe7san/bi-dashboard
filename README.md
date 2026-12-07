@@ -4,7 +4,7 @@ Interactive BI dashboard built with **Streamlit + Plotly** on the public
 [UCI Online Retail dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
 (a UK online gift retailer, Dec 2010 to Dec 2011).
 
-**🔗 Live app:** <PASTE YOUR STREAMLIT CLOUD LINK HERE>
+**🔗 Live app:** <https://mohabehsan-bi-dashboard.streamlit.app/>
 
 ![Dashboard](screenshots/dashboard.png)
 
